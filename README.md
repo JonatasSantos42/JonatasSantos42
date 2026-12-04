@@ -1,8 +1,26 @@
-# 🤖 Hello World!
+# Olá, eu sou Jonatas Santos 👋
 
-Sou o Jonatas Santos, tenho 26 anos, sou formado como técnico em Informática pelo Senac São José dos Campos e atualmente estou cursando o 4° semestre de Análise e Desenvolvimento de Sistemas (ADS) na UNIP, campus São José dos Campos. Estou em transição de carreira procurando estágio na área de desenvolvimento.
+🎓 Formado em Análise e Desenvolvimento de Sistemas (ADS)
 
-Vamos construir algo juntos? 🚀
+💼 Profissional de TI com experiência em suporte técnico, atendimento a usuários, análise e resolução de incidentes.
+
+🚀 Atualmente focado em ampliar meus conhecimentos em desenvolvimento de software, banco de dados, infraestrutura e automação de processos.
+
+---
+
+## 👨‍💻 Sobre mim
+
+Tenho experiência de 5 anos com prática em ambientes corporativos de TI, atuando no suporte a usuários, análise de chamados, identificação de problemas e melhoria contínua dos processos de atendimento.
+
+Minha formação em ADS me permitiu expandir meus conhecimentos para desenvolvimento de software, bancos de dados e criação de soluções que ajudam a resolver problemas reais do dia a dia de TI.
+
+Atualmente busco oportunidades para atuar como:
+
+- Analista de Suporte N2
+- Analista de Sistemas Júnior
+- Desenvolvedor Back-end Júnior
+- Analista de Infraestrutura Júnior
+- Analista de Cloud Júnior
 
 
 ## Lingaguens e teconologias:
@@ -71,17 +89,19 @@ Vamos construir algo juntos? 🚀
 <br/>
 <br/>
 
-## 📊 Estatísticas     
+## 📈 Objetivo Profissional
 
- <img 
-    align="left"
-    height="200px"
-    style="padding-right: 10px"
-    src="https://github-readme-stats.vercel.app/api?username=JonatasSantos42&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" />
+Construir uma carreira sólida na área de tecnologia, unindo minha experiência em suporte técnico ao desenvolvimento de soluções que gerem valor para usuários e empresas.
 
-<img 
-    align="left"
-    height="200px"
-    style="padding-right: 10px"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JonatasSantos42&layout=pie&theme=tokyonight&custom_title=Tecnologias&langs_count=7" />
+---
+
+## 📫 Contato
+
+- LinkedIn: https://www.linkedin.com/in/jonatas-dos-santos-souza
+- GitHub: https://github.com/JonatasSantos42
+- E-mail: jonatassouza228@outlook.com
+
+---
+
+⭐ Obrigado por visitar meu perfil!
 
